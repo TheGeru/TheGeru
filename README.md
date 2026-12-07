@@ -1,5 +1,8 @@
 <div align="center">
 
+  <!-- Banner principal -->
+  <img src="assets/Banner Github.svg" alt="Banner de Brandon" width="100%">
+
   # Hola, soy Brandon 👋
 
   **Ingeniero en Desarrollo y Gestión de Software**  
