@@ -9,7 +9,6 @@
   Abierto a colaborar en proyectos de **Frontend**, **Backend** y crecimiento profesional.
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-  [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/The_GeruPRX)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brandonalonsosalinas@gmail.com)
 
 </div>
