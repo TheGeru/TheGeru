@@ -2,13 +2,10 @@
 
   <!-- Banner principal -->
   <img src="assets/Banner Github.svg" alt="Banner de Brandon" width="100%">
-
-  # Hola, soy Brandon 👋
-
-  **Ingeniero en Desarrollo y Gestión de Software**  
+  
   *Recién egresado de la Universidad Tecnológica de San Juan del Río (UTSJR)*
 
-  Apasionado por el desarrollo web y móvil, el trabajo en equipo y seguir aprendiendo nuevas tecnologías.  
+  Soy un apasionado por el desarrollo web y móvil, el trabajo en equipo y seguir aprendiendo nuevas tecnologías.  
   Abierto a colaborar en proyectos de **Frontend**, **Backend** y crecimiento profesional.
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
@@ -21,7 +18,7 @@
 
 ## 👨‍💻 Sobre mí
 
-- 🎓 Egresado / En etapa final de **Ingeniería en Desarrollo y Gestión de Software** en la UTSJR, con grado de **TSU** concluido.
+- 🎓 Egresado en **Ingeniería en Desarrollo y Gestión de Software** en la UTSJR, con grado de **TSU** concluido.
 - 💻 Interesado en construir aplicaciones web y móviles bien estructuradas, cuidando tanto la lógica como la experiencia de usuario.
 - 🌱 Profundizando actualmente en **React**, **Python** y buenas prácticas de **estructuras de datos** y arquitectura.
 - 🤝 Disponible para colaborar en equipos, proyectos open-source o iniciativas full-stack / backend.
