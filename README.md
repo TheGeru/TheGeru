@@ -8,7 +8,7 @@
   Soy un apasionado por el desarrollo web y móvil, el trabajo en equipo y seguir aprendiendo nuevas tecnologías.  
   Abierto a colaborar en proyectos de **Frontend**, **Backend** y crecimiento profesional.
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+  [![LinkedIn](https://www.linkedin.com/in/brandon-alonso-salinas-829170232/)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brandonalonsosalinas@gmail.com)
 
 </div>
